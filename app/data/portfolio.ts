@@ -18,7 +18,7 @@ export const experience = [
     id: 1,
     role: "Associate (SDE II)",
     company: "Deutsche Bank",
-    duration: "2019 - Present",
+    duration: "2023 - Present",
     description: [
       {
         section: "AI & Machine Learning",
